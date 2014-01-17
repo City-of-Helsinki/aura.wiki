@@ -46,7 +46,7 @@ Response will a include a list of `<int>` points of historical location data for
 
     since=<time>
 
-Show only plows that have been active since `<time>`. `<time>` can be a timestamp or a relative time.
+Show only plows that have been active since `<time>`. `<time>` can be a timestamp or a relative time. When querying details of a single plow, will return historical locations since `<time>`.
 
     limit=<int>
 
