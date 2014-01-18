@@ -52,6 +52,10 @@ Show only plows that have been active since `<time>`. `<time>` can be a timestam
 
 Return at most `<int>` plows.
 
+    temporal_resolution=<int>
+
+When querying individual plow details, return historical locations that must be at least `<int>` seconds apart.
+
 ### Examples
 
     http://dev.stadilumi.fi/api/v1/snowplow/5407?history=50
