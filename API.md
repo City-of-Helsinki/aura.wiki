@@ -1,4 +1,4 @@
-The snowplow API allows querying the locations of the snowplows in the Helsinki area. Check out the [demo application](http://dev.stadilumi.fi/static/demo/index.html) and its CoffeeScript [source](https://github.com/codeforeurope/aura/blob/master/demo/js/aura.coffee).
+The snowplow API allows querying the locations of the snowplows in the Helsinki area. Check out the [Aurat kartalla application](http://auratkartalla.com) and its [source](https://github.com/sampsakuronen/snowplow-visualization).
 
 The API is accessible at:
 
