@@ -2,13 +2,13 @@ The snowplow API allows querying the locations of the snowplows in the Helsinki 
 
 The API is accessible at:
 
-    http://dev.stadilumi.fi/api/v1/snowplow/
+    http://dev.hel.fi/aura/v1/snowplow/
 
 Example query result:
 
     {
         id: "5407",
-        last_loc: {
+        last_location: {
             timestamp: "2013-02-19T10:37:33",
             coords: [
                 24.95477988702919,
@@ -20,7 +20,7 @@ Example query result:
         }
     },
 
-The field `last_loc` is the plow's last recorded coordinate with a timestamp. `last_loc` is updated as new coordinates are received.
+The field `last_location` is the plow's last recorded location with a timestamp. `last_location` is updated as new samples are received.
 
 `events` describes what kind of activity the plow was performing at that location. Values include:
 
@@ -33,7 +33,7 @@ The field `last_loc` is the plow's last recorded coordinate with a timestamp. `l
 
 In order to retrieve detailed information for a single plow, the URL is formed like this:
 
-    http://dev.stadilumi.fi/api/v1/snowplow/<id>
+    http://dev.hel.fi/aura/v1/snowplow/<id>
 
 Query parameters
 ----------------
@@ -58,10 +58,10 @@ When querying individual plow details, return historical locations that must be 
 
 ### Examples
 
-    http://dev.stadilumi.fi/api/v1/snowplow/5407?history=50
+    http://dev.hel.fi/aura/v1/snowplow/5407?history=50
 
 The query above will display information about plow `5407` with 50 previous locations included.
 
-    http://dev.stadilumi.fi/api/v1/snowplow/?since=2hours+ago&limit=10
+    http://dev.hel.fi/aura/v1/snowplow/?since=2hours+ago&limit=10
 
 This will return at most 10 plow routes that were active 2 hours ago or more recently.
