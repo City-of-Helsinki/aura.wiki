@@ -26,9 +26,15 @@ The field `last_location` is the plow's last recorded location with a timestamp.
 
 <dl>
   <dt>kv</dt><dd>Bicycle and pedestrian lanes</dd>
-  <dt>au</dt><dd>Snow removal</dd>
-  <dt>su</dt><dd>De-icing with salt</dd>
-  <dt>hi</dt><dd>Spreading sand</dd>
+  <dt>au</dt><dd>Snow removal (auraus)</dd>
+  <dt>su</dt><dd>De-icing with salt (suolaus)</dd>
+  <dt>hi</dt><dd>Spreading sand (hiekoitus)</dd>
+  <dt>nt</dt><dd>Mowing (niitto)</dd>
+  <dt>ln</dt><dd>"Lanaus"</dd>
+  <dt>hs</dt><dd>Planing (höyläys)</dd>
+  <dt>pe</dt><dd>Street washing (kadunpesu)</dd>
+  <dt>ps</dt><dd>"Pölynsidonta"</dd>
+  <dt>hn</dt><dd>Sand removal (hiekannosto)</dd>
 </dl>
 
 In order to retrieve detailed information for a single plow, the URL is formed like this:
